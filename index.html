@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellfix Infotech</title>
+
+<style>
+body {margin:0;font-family:Arial;background:#f5f7fa;}
+
+/* HEADER (LIGHT BLACK) */
+header {
+display:flex;
+justify-content:space-between;
+align-items:center;
+background: linear-gradient(90deg, #1c1c1c, #2a2a2a);
+padding:10px 15px;
+flex-wrap:wrap;
+}
+.left {display:flex;align-items:center;gap:10px;}
+.logo {width:50px;height:50px;border-radius:50%;object-fit:cover;}
+.title h2 {color:#fff;margin:0;}
+.title p {color:#ccc;margin:0;font-size:12px;}
+nav a {color:#fff;margin-left:15px;text-decoration:none;font-size:14px;}
+nav a:hover {color:#00c3ff;}
+
+/* HERO */
+.hero {
+background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('background.jpg');
+background-size:cover;
+background-position:center;
+padding:100px 20px;
+color:#fff;
+}
+.hero h1 {font-size:36px;margin:0;}
+.hero p {margin:10px 0 20px;color:#ddd;}
+
+/* BUTTON */
+.btn-box {display:flex;gap:12px;flex-wrap:wrap;}
+.btn {
+display:inline-flex;
+align-items:center;
+justify-content:center;
+height:45px;
+padding:0 20px;
+border-radius:25px;
+color:#fff;
+text-decoration:none;
+font-weight:bold;
+}
+.call {background:#007bff;}
+.whatsapp {background:#25D366;}
+
+/* SERVICES */
+.services {
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.service-box {
+background:#fff;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+.service-box:hover {transform:translateY(-5px);}
+.service-box img {width:100%;height:140px;object-fit:cover;}
+.service-box h3 {margin:10px;}
+.service-box p {margin:0 10px 15px;font-size:13px;color:#555;}
+
+/* REVIEWS */
+.reviews {background:#fff;padding:20px;text-align:center;}
+
+/* FORM */
+.form {background:#fff;margin:20px;padding:20px;border-radius:10px;}
+.form input,.form textarea {
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+/* MAP */
+.map iframe {width:100%;height:250px;border:0;}
+
+/* FLOAT */
+.float {position:fixed;bottom:20px;right:15px;}
+.float a {
+display:block;
+margin:8px 0;
+padding:12px;
+border-radius:50%;
+color:#fff;
+text-align:center;
+}
+.callf {background:#007bff;}
+.whatsappf {background:#25D366;}
+
+/* FOOTER */
+.footer {text-align:center;padding:15px;color:#777;}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="left">
+<img src="logo.png" class="logo">
+<div class="title">
+<h2>Wellfix Infotech</h2>
+<p>Laptop Repair Experts</p>
+</div>
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Wellfix<br>Infotech</h1>
+<p>Fast, Reliable Laptop & PC Repair Service at Your Doorstep</p>
+
+<div class="btn-box">
+<a href="tel:+918928531016" class="btn call">📞 Call Now</a>
+<a href="https://wa.me/918928531016" class="btn whatsapp">💬 WhatsApp</a>
+</div>
+</div>
+
+<!-- SERVICES -->
+<div class="services">
+
+<div class="service-box">
+<img src="laptop.jpg">
+<h3>Laptop Service</h3>
+<p>Screen, battery, keyboard replacement and complete laptop repair with fast service.</p>
+</div>
+
+<div class="service-box">
+<img src="pc.jpg">
+<h3>PC Repair</h3>
+<p>Desktop repair, hardware upgrade, slow PC fix and troubleshooting solutions.</p>
+</div>
+
+<div class="service-box">
+<img src="software.jpg">
+<h3>Software Installation</h3>
+<p>Windows installation, drivers setup and all essential software installation.</p>
+</div>
+
+<div class="service-box">
+<img src="data.jpg">
+<h3>Data Recovery</h3>
+<p>Recover deleted or lost data from hard disk, SSD, pen drive and memory card.</p>
+</div>
+
+<div class="service-box">
+<img src="motherboard.jpg">
+<h3>Motherboard Repair</h3>
+<p>Advanced chip-level motherboard repair with proper diagnosis.</p>
+</div>
+
+</div>
+
+<!-- REVIEWS -->
+<div class="reviews">
+<h3>Customer Reviews</h3>
+<p>⭐⭐⭐⭐⭐ Very fast service</p>
+<p>⭐⭐⭐⭐⭐ Trusted and professional work</p>
+</div>
+
+<!-- FORM -->
+<div class="form">
+<h3>Enquiry Form</h3>
+<input type="text" placeholder="Your Name">
+<input type="number" placeholder="Mobile Number">
+<textarea placeholder="Your Problem"></textarea>
+</div>
+
+<!-- MAP -->
+<div class="map">
+<h3 style="text-align:center;">📍 Our Location</h3>
+<iframe src="https://www.google.com/maps?q=Building+No+164+Kannamwar+Nagar+2+Vikhroli+East+Mumbai&output=embed"></iframe>
+</div>
+
+<div class="footer">
+© 2026 Wellfix Infotech
+</div>
+
+<!-- FLOAT -->
+<div class="float">
+<a href="tel:+918928531016" class="callf">📞</a>
+<a href="https://wa.me/918928531016" class="whatsappf">💬</a>
+</div>
+
+</body>
+</html>
